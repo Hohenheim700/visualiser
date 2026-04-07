@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualiseur 3D Moderne</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🎨 Visualiseur 3D</h1>
+            <p>Explorez les objets en 3D interactifs</p>
+        </header>
+
+        <main class="main-content">
+            <div class="canvas-container" id="canvas-container"></div>
+
+            <aside class="controls-panel">
+                <h2>Contrôles</h2>
+                
+                <div class="control-group">
+                    <label for="object-select">Objet :</label>
+                    <select id="object-select">
+                        <option value="cube">Cube</option>
+                        <option value="sphere">Sphère</option>
+                        <option value="torus">Torus</option>
+                        <option value="pyramid">Pyramide</option>
+                        <option value="cylinder">Cylindre</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label for="color-picker">Couleur :</label>
+                    <input type="color" id="color-picker" value="#0066ff">
+                </div>
+
+                <div class="control-group">
+                    <label for="speed-slider">Vitesse rotation :</label>
+                    <input type="range" id="speed-slider" min="0" max="10" value="3" step="0.1">
+                    <span id="speed-value">3</span>
+                </div>
+
+                <div class="control-group">
+                    <label for="scale-slider">Taille :</label>
+                    <input type="range" id="scale-slider" min="0.5" max="3" value="1" step="0.1">
+                    <span id="scale-value">1</span>
+                </div>
+
+                <div class="control-group">
+                    <button id="reset-btn" class="btn">Réinitialiser</button>
+                    <button id="wireframe-btn" class="btn">Wireframe</button>
+                </div>
+
+                <div class="info-panel">
+                    <h3>Instructions</h3>
+                    <p>🖱️ <strong>Souris :</strong> Faites glisser pour tourner</p>
+                    <p>⚙️ <strong>Contrôles :</strong> Modifiez l'objet</p>
+                    <p>📱 <strong>Mobile :</strong> Touchez et glissez</p>
+                </div>
+            </aside>
+        </main>
+
+        <footer class="footer">
+            <p>© 2026 Visualiseur 3D | Powered by Three.js</p>
+        </footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
